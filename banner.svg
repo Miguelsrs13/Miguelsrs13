@@ -50,7 +50,7 @@
   </text>
 
   <text x="72" y="150" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="500" fill="#CBD5E1">
-    Técnico em Informática pelo CEFET-MG &#183; Desenvolvimento Web &amp; Desktop
+    Técnico em Informática pelo CEFET-MG
   </text>
 
   <rect x="72" y="172" width="240" height="4" rx="2" fill="url(#accentGrad)">
@@ -58,7 +58,7 @@
   </rect>
 
   <text x="72" y="208" font-family="'Consolas', 'Courier New', monospace" font-size="14.5" fill="#94A3B8">
-    &gt; C / C++ &#8226; Python &#8226; Java &#8226; PHP &#8226; JavaScript &amp; React &#8226; POO &amp; MVC
+    &gt; C / C++ &#8226; Python &#8226; Java &#8226; PHP &#8226; Java &amp; React &#8226; POO &amp; MVC
   </text>
 
   <text x="72" y="234" font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#64748B">
