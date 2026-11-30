@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%" height="265">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090817"/>
@@ -27,44 +27,41 @@
     </pattern>
   </defs>
 
-  <!-- Base rounded card -->
-  <rect width="900" height="260" rx="18" fill="url(#bgGrad)"/>
-  <rect width="900" height="260" rx="18" fill="url(#grid)"/>
-  <rect width="900" height="260" rx="18" fill="url(#purpleGlow)"/>
-  <rect width="900" height="260" rx="18" fill="url(#blueGlow)"/>
-  <rect x="1" y="1" width="898" height="258" rx="17" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect width="900" height="265" rx="18" fill="url(#bgGrad)"/>
+  <rect width="900" height="265" rx="18" fill="url(#grid)"/>
+  <rect width="900" height="265" rx="18" fill="url(#purpleGlow)"/>
+  <rect width="900" height="265" rx="18" fill="url(#blueGlow)"/>
+  <rect x="1" y="1" width="898" height="263" rx="17" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.45" stroke-width="1.5"/>
 
-  <!-- Decorative glowing code brackets -->
-  <text x="745" y="155" font-family="'Courier New', monospace" font-size="96" font-weight="bold" fill="url(#accentGrad)" opacity="0.13">&lt;/&gt;</text>
+  <text x="740" y="158" font-family="'Courier New', monospace" font-size="96" font-weight="bold" fill="url(#accentGrad)" opacity="0.13">&lt;/&gt;</text>
 
-  <!-- Animated glowing dots -->
-  <circle cx="76" cy="52" r="5" fill="#A855F7">
+  <circle cx="76" cy="48" r="5" fill="#A855F7">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="96" cy="52" r="5" fill="#6366F1">
+  <circle cx="96" cy="48" r="5" fill="#6366F1">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" begin="0.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="116" cy="52" r="5" fill="#38BDF8">
+  <circle cx="116" cy="48" r="5" fill="#38BDF8">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" begin="1s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Main Heading -->
-  <text x="72" y="118" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="42" font-weight="800" fill="#F8FAFC">
-    Olá, eu sou o <tspan fill="url(#accentGrad)">Miguelsrs13</tspan>
+  <text x="72" y="110" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="40" font-weight="800" fill="#F8FAFC">
+    Olá, eu sou o <tspan fill="url(#accentGrad)">Miguel Silva</tspan>
   </text>
 
-  <!-- Subtitle -->
-  <text x="72" y="158" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">
-    Estudante de TI no CEFET-MG (Contagem) &#183; Desenvolvedor em Formação
+  <text x="72" y="150" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="500" fill="#CBD5E1">
+    Técnico em Informática pelo CEFET-MG &#183; Desenvolvimento Web &amp; Desktop
   </text>
 
-  <!-- Accent divider -->
-  <rect x="72" y="178" width="220" height="4" rx="2" fill="url(#accentGrad)">
-    <animate attributeName="width" values="180;260;180" dur="5s" repeatCount="indefinite"/>
+  <rect x="72" y="172" width="240" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="190;290;190" dur="5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Tagline -->
-  <text x="72" y="214" font-family="'Consolas', 'Courier New', monospace" font-size="15" fill="#94A3B8">
-    &gt; C++ &#8226; PHP &#8226; Estruturas de Dados &#8226; Desenvolvimento Web
+  <text x="72" y="208" font-family="'Consolas', 'Courier New', monospace" font-size="14.5" fill="#94A3B8">
+    &gt; C / C++ &#8226; Python &#8226; Java &#8226; PHP &#8226; JavaScript &amp; React &#8226; POO &amp; MVC
+  </text>
+
+  <text x="72" y="234" font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#64748B">
+    Belo Horizonte / Contagem - MG &#183; @Miguelsrs13
   </text>
 </svg>
